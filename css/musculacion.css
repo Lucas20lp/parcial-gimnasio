@@ -1,0 +1,58 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /*fuente de letra*/
+    margin: 0;    
+    padding: 0;
+    background-color: #f4f4f4;  /*color de fondo*/
+}
+.superior{
+  text-align: center;
+  color: #fff;
+  padding: 5px;
+  background-color: #0a1a31;
+  font-size: 1.5em;
+  width: 100%;
+}
+
+.logo{
+  width: 10%;
+}
+
+
+.img{ 
+  width: 100%;
+}
+
+.hola img{
+  padding: 50px; /* imagen para abajo*/
+  margin-left: 100px; /*imagen al medio */
+  width: 600px;   /* achica la imagen al ancho deseado */
+  height: auto;
+  border-radius: 60px;
+}
+
+.hola{
+  font-size: 20px;
+  text-align: center;
+  display: flex;          /* activa el flex */
+  align-items: center;    /* centra verticalmente */
+  gap: 20px;              /* espacio entre imagen y texto */
+  padding: 20px;
+}
+.texto{
+  background-color: rgb(133, 243, 243);
+
+  padding: 25px;
+  margin: 25px;
+}
+
+.boton{
+  background-color:#0a1a31 ;
+  color: #fff;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 25px;
+  padding: 15px;
+  cursor: pointer;
+  
+}

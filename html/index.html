@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GYM</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header><!--Encabezado Principal-->
+
+            <h1>Gimnasio Fuerza Total</h1>      <!--Titulo del header-->
+            <p>Bienvenido a nuestro gimnasio. ¡Entrena con nosotros y alcanza tus metas!</p>     <!--parrafo del header-->
+            <img class="logo" src="/img/logo.webp" alt="" />        <!--imagen del header-->
+
+    </header>
+
+            <!-- Botón para ir a la tienda -->
+    <button class="boton-tienda" onclick="location.href='#tienda'">Ver suplementos</button>
+
+    <hr />    <!--Linea orizontal que separa secciones-->
+
+    <!-- Servicios -->
+    <h2>Servicios del gimnasio</h2>   <!--subtitulo -->
+
+  <ul>
+      <!--ul Crea Lista--> <!--li define elementos--> <!--a crea enlaces-->
+
+      <li> 
+        <a href="/img/clases de musculacion.webp">Clases de musculación</a>   
+      </li>
+      
+      <li> 
+        <a href="/html/funcional.html">Entrenamiento funcional</a>
+      </li>
+
+      <li> 
+        <a href="/html/nutricion.html" >Asesoramiento nutricional</a>
+      </li>
+
+      <li> 
+        <a href="/html/crossfit.html" >CrossFit y más</a>
+      </li>
+      
+  </ul>
+
+    <hr />
+    <!--Linea orizontal que separa secciones-->
+
+    <!-- Sección de tienda -->
+
+    <h2 id="tienda">Tienda de Suplementos</h2>   <!--Subtitulo de la tienda-->
+    <p>Estos son algunos de los suplementos que ofrecemos en nuestra tienda:</p>    <!--Parrafo de la tienda-->
+
+    <div class="producto">         <!--Contenedor de la 1era imagen-->
+      <img src="/img/proteina.jpeg" alt="Proteína Whey" />  <!--Imagen-->
+      <h3>Proteína Whey 1kg</h3>     <!--Titulo de la imagen-->
+      <p>$38.000</p>  <!--Precio-->
+      <a href="carrito.html" class="btn-comprar" target="_blank">Comprar</a>  <!--Link para comprar-->
+    </div>
+
+    <div class="producto">     <!--Contenedor de la 2da imagen-->
+      <img src="/img/Creatina.webp" alt="Creatina Monohidratada" />   <!--Imagen-->
+      <h3>Creatina Monohidratada</h3>   <!--Titulo de la imagen-->
+      <p>$45.000</p>      <!--Precio-->
+      <a href="carrito.html" class="btn-comprar" target="_blank">Comprar</a>    <!--Link para comprar-->
+    </div>
+
+    <div class="producto">      <!--Contenedor de la 3era imagen-->
+      <img src="/img/aminoacidos.jfif" alt="Aminoácidos BCAA" />    <!--Imagen-->
+      <h3>Aminoácidos BCAA</h3>   <!--Titulo de la imagen-->
+      <p>$30.000</p>      <!--Precio-->
+      <a href="carrito.html" class="btn-comprar" target="_blank">Comprar</a>    <!--Link para comprar-->
+    </div>
+
+    <div class="producto">      <!--Contenedor de la 4ta imagen-->
+      <img src="/img/pre entreno.jfif"Pre-entrenamiento explosivo" />   <!--Imagen-->
+      <h3>Pre-entrenamiento explosivo</h3>    <!--Titulo de la imagen-->
+      <p>$28.000</p>      <!--Precio-->
+      <a href="carrito.html" class="btn-comprar" target="_blank">Comprar</a>    <!--Link para comprar-->
+    </div>
+
+    <div class="producto">      <!--Contenedor de la 5ta imagen-->
+      <img src="/img/multivitaminas.jfif" alt="Multivitamínicos" />   <!--Imagen-->
+      <h3>Multivitamínicos</h3>   <!--Titulo de la imagen-->
+      <p>$45.000</p>      <!--Precio-->
+      <a href="carrito.html" class="btn-comprar" target="_blank">Comprar</a>    <!--Link para comprar-->
+    </div>
+
+    <footer>        <!--Parte final de la pagina-->
+      <p class="p-footer">
+        Para comprar, visítanos en el gimnasio o contáctanos por redes sociales.
+      </p>
+
+      <ul class="redes">      <!--Crea lista-->
+        <li class="ig">       <!--Lista desordenada-->
+          <a href="https://www.instagram.com/" target="_blank">Siguenos en instagram</a> <!--Link para instagram-->
+        </li>
+        <li class="face">
+          <a href="https://www.facebook.com/" target="_blank">Siguenos Facebook</a>   <!--Link para -->
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>

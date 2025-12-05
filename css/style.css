@@ -1,0 +1,280 @@
+/* Estilos generales para toda la página */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /*fuente de letra*/
+    margin: 0;    
+    padding: 0;
+    background-color: #f4f4f4;  /*color de fondo*/
+}
+/* Encabezado superior */
+header{
+    background-color: #0a1a31;   /*color de fondo del header*/
+    color: #ffffff;     /*color de la letra del header*/
+    padding: 15px 10px;     /*espacio para abajo y arriba del header*/  
+    text-align: center;    /*texto centrado*/
+}
+
+.logo{
+    width: 10%;   /*tamaño del logo img*/
+}
+
+.arriba h1 {
+    
+    font-size: 2.5em; /*tamaño de la letra titulo*/
+}
+
+.arriba p {
+    font-size: 1.1em;   /*tamaño de letra parrafo*/
+    margin-top: 5px;     /*espacio para abajo entre titulo y parrafo*/
+}
+
+/* Contenido principal */
+body > h2,
+body > ul,
+body > p,
+body > hr {
+    width: 90%;     /*ancho*/
+    max-width: 1000px;
+    margin-left: auto;  /** para que los servicios del gym se centren**/
+    margin-right: auto;
+}
+
+
+.arriba + p a:hover {   /*hover para cursor*/
+    background-color: #16a085;   /*color de fondo del boton al pasar el cursor*/
+    transform: translateY(-2px);   /*movimiento del boton*/
+    color: #fff;    /*color de la letra boton*/
+}
+
+ul li a {
+  display: flex;    /*act contenedor flexible*/ 
+  text-decoration: none; /* Saca el subrayado */
+  background-color: #0a1a31; /* color de fondo de los links */
+  color: white; /* Texto blanco */
+  padding: 12px 20px;  /*tamaño de cada links*/
+  border-radius: 8px; /* Bordes redondeados */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: bold;   /*text negrita*/
+}
+
+ul li a:hover {
+  background-color: #27ae60; /* Un verde más oscuro al pasar el mouse */
+  transform: translateY(-2px); /* Efecto de levantarse */
+}
+
+
+/* Línea separadora */
+hr {
+    border: 0;  
+    height: 1px;
+    background: #ddd;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 40px;
+    border-bottom: 2px solid #1abc9c;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h2, #tienda + p { /*subtitulo y parrafo de la tienda*/
+    text-align: center;
+    color: black;
+    font-weight: bold;
+}
+
+/* Listas como tarjetas de los servicios del */
+ul {
+    list-style: none;
+    padding: 0;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+ul li { /* espacio entre tarjetas y bordes*/
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+
+/*  NUEVO: Botón para ir a la tienda */
+.boton-tienda {
+    background-color: #0a1a31;
+    color: #fff;
+    padding: 12px 25px;  /*tamaño del div del boton*/
+    border: none;  
+    border-radius: 5px;
+    font-weight: bold;  /*negrita*/
+    cursor: pointer;
+    display: block;
+    margin: 30px auto; /*30px boton hacia abajo y auto al medio*/
+    font-size: 100%;
+}
+
+.boton-tienda:hover {
+    background-color: #16a085;
+    transform: translateY(-2px);
+}
+
+/*  NUEVO: Tarjetas de productos */
+.producto {
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 15px;   /*tamaño de caja del prod*/
+    margin: 15px;   /*espacion entre cajas prod*/
+    width: 235px;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.producto img {
+    width: 100%;
+    height: 200%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+
+.btn-comprar{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 20px;
+    background-color: #3498db;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+
+
+}
+.p-footer{
+    text-align: center;    /*texto centrado*/
+    padding: 4px 50px;    /*tamaño de contenedor del parrafo*/
+    color: rgb(0, 0, 0);
+    background-color: #6d968d;    
+    font-weight: bold;      /*negrita*/
+}
+
+.redes{
+    display: flex;  /*act contenedor flexible*/
+    
+    justify-content: center;
+    align-items: center;
+
+}
+.ig a{
+    background-color: purple;
+}
+
+
+
+
+
+
+
+
+/* ===============================
+   LOGIN & REGISTER (DISEÑO NUEVO)
+   =============================== */
+
+body.login-page,
+body.register-page {
+    background: linear-gradient(135deg, #0a1a31, #000); /* fondo degradado */
+    min-height: 100vh; /* alto total de pantalla */
+    display: flex; /* activa flexbox */
+    align-items: center; /* centrado vertical */
+    justify-content: center; /* centrado horizontal */
+}
+
+.container {
+    width: 100%; /* ancho completo */
+    max-width: 420px; /* ancho máximo */
+    background: #ffffff; /* fondo blanco */
+    padding: 35px; /* espacio interno */
+    border-radius: 12px; /* bordes redondeados */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4); /* sombra */
+    text-align: center; /* texto centrado */
+}
+
+.container h1 {
+    margin-bottom: 20px; /* espacio debajo del título */
+    color: #0a1a31; /* color del título */
+}
+
+.container form {
+    display: flex; /* flexbox */
+    flex-direction: column; /* en columna */
+    gap: 15px; /* espacio entre campos */
+}
+
+.container label {
+    text-align: left; /* texto a la izquierda */
+    font-weight: bold; /* negrita */
+    color: #333; /* color oscuro */
+}
+
+.container input,
+.container select {
+    padding: 10px; /* espacio interno */
+    border-radius: 8px; /* bordes redondeados */
+    border: 1px solid #ccc; /* borde gris */
+    font-size: 14px; /* tamaño de letra */
+}
+
+.container input:focus,
+.container select:focus {
+    outline: none; /* saca borde azul */
+    border-color: #16a085; /* borde verde al escribir */
+}
+
+.container button {
+    margin-top: 10px; /* espacio arriba */
+    padding: 12px; /* tamaño del botón */
+    border-radius: 8px; /* bordes del botón */
+    border: none; /* sin borde */
+    background: #0a1a31; /* fondo oscuro */
+    color: #fff; /* texto blanco */
+    font-weight: bold; /* negrita */
+    cursor: pointer; /* mano al pasar mouse */
+    transition: 0.3s; /* animación suave */
+}
+
+.container button:hover {
+    background: #16a085; /* cambia de color */
+    transform: translateY(-2px); /* efecto flotante */
+}
+
+.container p {
+    margin-top: 15px; /* espacio arriba */
+}
+
+.container a {
+    color: #0a1a31; /* color del link */
+    font-weight: bold; /* negrita */
+    text-decoration: none; /* sin subrayado */
+}
+
+.container a:hover {
+    text-decoration: underline; /* subrayado al pasar mouse */
+}
+
+/* LOGO EN LOGIN Y REGISTER */
+.logo-login {
+    width: 90px; /* tamaño del logo */
+    margin-bottom: 15px; /* espacio abajo */
+}
+
+
+
+
+
+
+
